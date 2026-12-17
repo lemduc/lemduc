@@ -12,7 +12,7 @@ repositories). 🏆 Best Paper, ICSA 2018. 📄 Tool paper on arcade-agent accep
 - 🔐 Depth in: authentication, OAuth/OIDC & SSO, Zero Trust, workload & non-human identity
 - ☁️ Focus: cloud-native security architecture, least-privilege & policy-as-code
 - 🤖 Interest: identity for the AI-agent era — delegation, scoping, and safe autonomy
-- 🎤 Speaking: [Identiverse 2024](https://www.youtube.com/watch?v=0LWC0AGyPwU&list=PLpKq7xRiIHaTnED9dAIusB4ffM_b8iyM4&index=61), *Lessons Learned on the Road to Educating Your IAM Clients*
+- 🎤 Speaking & training: [Identiverse 2024](https://www.youtube.com/watch?v=0LWC0AGyPwU&list=PLpKq7xRiIHaTnED9dAIusB4ffM_b8iyM4&index=61), *Lessons Learned on the Road to Educating Your IAM Clients* · 2026 two-session training on identity & AI agents for a national cybersecurity agency · guest lecture at VinUniversity
 - 🌐 More: [lemduc.github.io](https://lemduc.github.io)
 
 ### 🚀 Selected work
@@ -24,4 +24,6 @@ repositories). 🏆 Best Paper, ICSA 2018. 📄 Tool paper on arcade-agent accep
 | [**arcade-agent**](https://github.com/arcade-agent/arcade-agent) | Framework-agnostic tools for recovering & analyzing software architecture — MCP / LangChain / Claude SDK — [**site →**](https://arcade-agent.dev) |
 | [**arcade-analyze-skill**](https://github.com/lemduc/arcade-analyze-skill) | A Claude Code skill that recovers & visualizes any codebase's architecture — [**live demo →**](https://lemduc.github.io/arcade-analyze-skill/arcade-agent-python.html) |
 
-📫 **Open to talks, panels and research collaborations. Reach me:** [Email](mailto:duclm.bk@gmail.com) · [LinkedIn](https://linkedin.com/in/lemduc) · [Twitter](https://twitter.com/lemduc)
+📫 **Open to talks, panels, short trainings (half-day to two-day) and research collaborations.**\
+Topics: identity for AI agents · IAM & OAuth/OIDC · software architecture in the AI-coding era.\
+**Reach me:** [Email](mailto:duclm.bk@gmail.com) · [LinkedIn](https://linkedin.com/in/lemduc) · [Twitter](https://twitter.com/lemduc)
