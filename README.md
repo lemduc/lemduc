@@ -13,7 +13,7 @@ repositories). 🏆 Best Paper, ICSA 2018. 📄 Tool paper on arcade-agent accep
 - ☁️ Focus: cloud-native security architecture, least-privilege & policy-as-code
 - 🤖 Interest: identity for the AI-agent era — delegation, scoping, and safe autonomy
 - 🎤 Speaking & training: [Identiverse 2024](https://www.youtube.com/watch?v=0LWC0AGyPwU&list=PLpKq7xRiIHaTnED9dAIusB4ffM_b8iyM4&index=61), *Lessons Learned on the Road to Educating Your IAM Clients* · 2026 two-session training on identity & AI agents for a national cybersecurity agency · guest lecture at VinUniversity
-- 🌐 More: [lemduc.github.io](https://lemduc.github.io)
+- 🌐 Practice (talks, trainings, notes): [**lemduc.com**](https://lemduc.com) · Academic: [lemduc.github.io](https://lemduc.github.io)
 
 ### 🚀 Selected work
 
@@ -26,4 +26,4 @@ repositories). 🏆 Best Paper, ICSA 2018. 📄 Tool paper on arcade-agent accep
 
 📫 **Open to talks, panels, short trainings (half-day to two-day) and research collaborations.**\
 Topics: identity for AI agents · IAM & OAuth/OIDC · software architecture in the AI-coding era.\
-**Reach me:** [Email](mailto:duclm.bk@gmail.com) · [LinkedIn](https://linkedin.com/in/lemduc) · [Twitter](https://twitter.com/lemduc)
+**Reach me:** [lemduc.com](https://lemduc.com) · [Email](mailto:duclm.bk@gmail.com) · [LinkedIn](https://linkedin.com/in/lemduc) · [Twitter](https://twitter.com/lemduc)
